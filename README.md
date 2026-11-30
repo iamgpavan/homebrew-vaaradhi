@@ -1,8 +1,9 @@
 # Homebrew tap for Vaaradhi
 
 ```bash
-brew install iamgpavan/vaaradhi/vaaradhi
-brew upgrade vaaradhi
+brew tap iamgpavan/vaaradhi    # once
+brew install vaaradhi
+brew upgrade vaaradhi          # updates
 ```
 
 The cask is updated automatically on each release. Builds come from
