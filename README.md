@@ -2,6 +2,7 @@
 
 ```bash
 brew tap iamgpavan/vaaradhi    # once
+brew trust iamgpavan/vaaradhi  # once: Homebrew asks you to trust third-party taps
 brew install vaaradhi
 brew upgrade vaaradhi          # updates
 ```
