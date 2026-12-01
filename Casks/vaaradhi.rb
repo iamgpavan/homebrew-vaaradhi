@@ -7,7 +7,7 @@ cask "vaaradhi" do
   desc "Database client for Postgres, MySQL, MongoDB and Redis"
   homepage "https://github.com/iamgpavan/vaaradhi-releases"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Vaaradhi.app"
 
