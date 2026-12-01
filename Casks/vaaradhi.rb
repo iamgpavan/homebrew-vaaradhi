@@ -1,8 +1,8 @@
 cask "vaaradhi" do
-  version "0.1.0-beta.4"
-  sha256 "52588e469f579f95e2c6480eff51bc1a7ded52ea8e5d6c5fd5334b4b2fb22931"
+  version "0.1.0-beta.5"
+  sha256 "50caf40655c3df7443273666dfc7385ac14b09cb24c4d422921c046ea5f25409"
 
-  url "https://github.com/iamgpavan/vaaradhi-releases/releases/download/v0.1.0-beta.4/Vaaradhi_0.1.0-beta.4_universal.dmg"
+  url "https://github.com/iamgpavan/vaaradhi-releases/releases/download/v0.1.0-beta.5/Vaaradhi_0.1.0-beta.5_universal.dmg"
   name "Vaaradhi"
   desc "Database client for Postgres, MySQL, MongoDB and Redis"
   homepage "https://github.com/iamgpavan/vaaradhi-releases"
