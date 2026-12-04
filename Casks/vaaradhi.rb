@@ -1,8 +1,8 @@
 cask "vaaradhi" do
-  version "0.1.0-beta.6"
-  sha256 "484fae5d92f4dc89ee2dc3945b1d21a4dd718d4838d5ba0f103ca67f5f3ec802"
+  version "0.1.0-beta.7"
+  sha256 "7af2587444acd3aa630ba0f979e28945732e1418d9954742e9d56d408d30505a"
 
-  url "https://github.com/iamgpavan/vaaradhi-releases/releases/download/v0.1.0-beta.6/Vaaradhi_0.1.0-beta.6_universal.dmg"
+  url "https://github.com/iamgpavan/vaaradhi-releases/releases/download/v0.1.0-beta.7/Vaaradhi_0.1.0-beta.7_universal.dmg"
   name "Vaaradhi"
   desc "Database client for Postgres, MySQL, MongoDB and Redis"
   homepage "https://github.com/iamgpavan/vaaradhi-releases"
@@ -10,6 +10,8 @@ cask "vaaradhi" do
   depends_on macos: :monterey
 
   app "Vaaradhi.app"
+  # ,  in the terminal.
+  binary "#{appdir}/Vaaradhi.app/Contents/MacOS/vaaradhi"
 
   # Not notarised yet: without this, Gatekeeper blocks the first launch.
   postflight do
